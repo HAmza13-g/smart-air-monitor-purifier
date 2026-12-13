@@ -148,10 +148,6 @@ smart-air-monitor-purifier/
 └── README.md
 ```
 
-## 📄 Licence
-
-(LICENSE).
-
 ## 👤 Auteur
 
-Greche Hamza(https://github.com/HAmza13-g)
+[Greche Hamza](https://github.com/HAmza13-g)
