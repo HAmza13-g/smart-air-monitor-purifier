@@ -7,12 +7,6 @@
 
 Système intelligent de **surveillance et d'amélioration de la qualité de l'air intérieur**. Il détecte automatiquement les conditions défavorables (gaz combustibles, chaleur, humidité excessive) et active une ventilation pour renouveler l'air.
 
-> 📷 *Ajoutez ici une photo ou une vidéo du montage : `docs/images/montage.jpg`*
->
-> `![Montage](docs/images/montage.jpg)`
-
----
-
 ## ✨ Fonctionnalités
 
 - **Mesure en continu** de la qualité de l'air (MQ-5), de la température et de l'humidité (DHT22), toutes les 2,5 secondes.
@@ -77,17 +71,16 @@ flowchart TD
 
 ## 🚀 Installation
 
-1. **Clonez** le dépôt :
-   ```bash
-   git clone https://github.com/<votre-utilisateur>/smart-air-monitor-purifier.git
-   ```
-2. **Installez les bibliothèques** via *Croquis ▸ Inclure une bibliothèque ▸ Gérer les bibliothèques* :
+1. le dépôt :
+  arduino arduino-uno air-quality mq5 dht22 iot home-automation lcd-i2c relay embedded
+
+3. **Installez les bibliothèques** via *Croquis ▸ Inclure une bibliothèque ▸ Gérer les bibliothèques* :
    - `LiquidCrystal I2C` (Frank de Brabander)
    - `DHT sensor library` (Adafruit)
    - `Adafruit Unified Sensor`
-3. Ouvrez `src/air_system/air_system.ino` dans l'IDE Arduino.
-4. Sélectionnez **Outils ▸ Type de carte ▸ Arduino Uno** et le bon port.
-5. **Téléversez** le programme.
+4. Ouvrez `src/air_system/air_system.ino` dans l'IDE Arduino.
+5. Sélectionnez **Outils ▸ Type de carte ▸ Arduino Uno** et le bon port.
+6. **Téléversez** le programme.
 
 > Le dossier du croquis doit porter le même nom que le fichier `.ino` (`air_system`), comme l'exige l'IDE Arduino.
 
@@ -155,14 +148,10 @@ smart-air-monitor-purifier/
 └── README.md
 ```
 
-## 🤝 Contribuer
-
-Les suggestions et corrections sont les bienvenues : ouvrez une *issue* ou proposez une *pull request* en décrivant clairement la modification et le matériel testé.
-
 ## 📄 Licence
 
-Distribué sous licence **MIT**. Voir le fichier [`LICENSE`](LICENSE).
+(LICENSE).
 
 ## 👤 Auteur
 
-Greche Hamza : [@votre-utilisateur](https://github.com/HAmza13-g)
+Greche Hamza(https://github.com/HAmza13-g)
